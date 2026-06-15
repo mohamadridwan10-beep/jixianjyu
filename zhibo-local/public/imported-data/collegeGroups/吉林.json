@@ -1,0 +1,215 @@
+{
+  "province": "吉林",
+  "year": 2024,
+  "colleges": [
+    {
+      "id": 1,
+      "name": "吉林大学",
+      "type": "985/211",
+      "location": "长春市",
+      "nature": "公办",
+      "level": "双一流",
+      "groups": [
+        {
+          "groupId": "JLU001",
+          "groupName": "医学类专业组",
+          "subjectRequirement": "物理+化学",
+          "minScore": 620,
+          "rankRequirement": 2000,
+          "majors": [
+            "临床医学(5+3一体化)",
+            "临床医学",
+            "口腔医学",
+            "预防医学",
+            "药学",
+            "护理学"
+          ],
+          "description": "医学类专业，要求物理和化学基础扎实"
+        },
+        {
+          "groupId": "JLU002", 
+          "groupName": "工科类专业组",
+          "subjectRequirement": "物理+不限",
+          "minScore": 600,
+          "rankRequirement": 3150,
+          "majors": [
+            "机械工程",
+            "车辆工程",
+            "材料科学与工程",
+            "计算机科学与技术",
+            "软件工程",
+            "电子信息工程"
+          ],
+          "description": "工科类专业，注重实践能力培养"
+        },
+        {
+          "groupId": "JLU003",
+          "groupName": "理科类专业组", 
+          "subjectRequirement": "物理+化学",
+          "minScore": 590,
+          "rankRequirement": 3850,
+          "majors": [
+            "数学与应用数学",
+            "物理学",
+            "化学",
+            "生物科学",
+            "地质学",
+            "大气科学"
+          ],
+          "description": "基础理科专业，培养科研能力"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "东北师范大学",
+      "type": "211",
+      "location": "长春市", 
+      "nature": "公办",
+      "level": "双一流",
+      "groups": [
+        {
+          "groupId": "NENU001",
+          "groupName": "师范类专业组",
+          "subjectRequirement": "物理+不限",
+          "minScore": 580,
+          "rankRequirement": 4600,
+          "majors": [
+            "数学与应用数学(师范)",
+            "物理学(师范)",
+            "化学(师范)",
+            "生物科学(师范)",
+            "地理科学(师范)",
+            "教育技术学"
+          ],
+          "description": "师范类专业，培养优秀教师"
+        },
+        {
+          "groupId": "NENU002",
+          "groupName": "文科类专业组",
+          "subjectRequirement": "历史+不限", 
+          "minScore": 570,
+          "rankRequirement": 5400,
+          "majors": [
+            "汉语言文学(师范)",
+            "历史学(师范)",
+            "思想政治教育(师范)",
+            "英语(师范)",
+            "心理学",
+            "教育学"
+          ],
+          "description": "文科师范类专业"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "长春理工大学",
+      "type": "省重点",
+      "location": "长春市",
+      "nature": "公办", 
+      "level": "省重点",
+      "groups": [
+        {
+          "groupId": "CUST001",
+          "groupName": "光电信息类专业组",
+          "subjectRequirement": "物理+不限",
+          "minScore": 550,
+          "rankRequirement": 7150,
+          "majors": [
+            "光电信息科学与工程",
+            "测控技术与仪器",
+            "电子信息工程",
+            "通信工程",
+            "自动化",
+            "电气工程及其自动化"
+          ],
+          "description": "光电特色专业，就业前景好"
+        },
+        {
+          "groupId": "CUST002",
+          "groupName": "机械类专业组",
+          "subjectRequirement": "物理+不限",
+          "minScore": 540,
+          "rankRequirement": 8500,
+          "majors": [
+            "机械设计制造及其自动化",
+            "机械电子工程", 
+            "工业设计",
+            "材料成型及控制工程",
+            "过程装备与控制工程"
+          ],
+          "description": "传统优势专业，实践性强"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "吉林农业大学",
+      "type": "省重点",
+      "location": "长春市",
+      "nature": "公办",
+      "level": "省重点", 
+      "groups": [
+        {
+          "groupId": "JLAU001",
+          "groupName": "农学类专业组",
+          "subjectRequirement": "物理+化学",
+          "minScore": 520,
+          "rankRequirement": 12000,
+          "majors": [
+            "农学",
+            "植物保护",
+            "园艺",
+            "动物科学",
+            "动物医学",
+            "食品科学与工程"
+          ],
+          "description": "农业特色专业，服务乡村振兴"
+        },
+        {
+          "groupId": "JLAU002",
+          "groupName": "生物技术类专业组",
+          "subjectRequirement": "物理+生物",
+          "minScore": 510,
+          "rankRequirement": 14000,
+          "majors": [
+            "生物技术",
+            "生物工程",
+            "环境科学",
+            "生态学",
+            "林学",
+            "园林"
+          ],
+          "description": "生物技术相关专业"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "长春工业大学",
+      "type": "省重点",
+      "location": "长春市",
+      "nature": "公办",
+      "level": "省重点",
+      "groups": [
+        {
+          "groupId": "CCUT001",
+          "groupName": "工科类专业组",
+          "subjectRequirement": "物理+不限",
+          "minScore": 500,
+          "rankRequirement": 16000,
+          "majors": [
+            "机械工程",
+            "材料科学与工程",
+            "化学工程与工艺",
+            "计算机科学与技术",
+            "软件工程",
+            "网络工程"
+          ],
+          "description": "应用型工科专业"
+        }
+      ]
+    }
+  ]
+}

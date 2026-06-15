@@ -1,0 +1,210 @@
+{
+  "generatedAt": "2026-06-09T08:31:14.008Z",
+  "source": "https://qc.qctool.live",
+  "files": [
+    {
+      "path": "collegeGroups/吉林.json",
+      "bytes": 5986,
+      "rows": 5,
+      "valid": true
+    },
+    {
+      "path": "employmentFlow/employment_data.json",
+      "bytes": 920555,
+      "rows": 1,
+      "valid": true
+    },
+    {
+      "path": "majors.json",
+      "bytes": 39515,
+      "rows": 1,
+      "valid": true
+    },
+    {
+      "path": "province/上海.json",
+      "bytes": 148747,
+      "rows": 1013,
+      "valid": true
+    },
+    {
+      "path": "province/云南.json",
+      "bytes": 479355,
+      "rows": 3506,
+      "valid": true
+    },
+    {
+      "path": "province/内蒙古.json",
+      "bytes": 410207,
+      "rows": 2712,
+      "valid": true
+    },
+    {
+      "path": "province/北京.json",
+      "bytes": 130628,
+      "rows": 903,
+      "valid": true
+    },
+    {
+      "path": "province/吉林.json",
+      "bytes": 513880,
+      "rows": 2502,
+      "valid": true
+    },
+    {
+      "path": "province/四川.json",
+      "bytes": 489926,
+      "rows": 3719,
+      "valid": true
+    },
+    {
+      "path": "province/天津.json",
+      "bytes": 259097,
+      "rows": 1928,
+      "valid": true
+    },
+    {
+      "path": "province/宁夏.json",
+      "bytes": 156283,
+      "rows": 1099,
+      "valid": true
+    },
+    {
+      "path": "province/安徽.json",
+      "bytes": 540000,
+      "rows": 3664,
+      "valid": true
+    },
+    {
+      "path": "province/山东.json",
+      "bytes": 527749,
+      "rows": 3898,
+      "valid": true
+    },
+    {
+      "path": "province/山西.json",
+      "bytes": 530848,
+      "rows": 3588,
+      "valid": true
+    },
+    {
+      "path": "province/广东.json",
+      "bytes": 371875,
+      "rows": 2733,
+      "valid": true
+    },
+    {
+      "path": "province/广西.json",
+      "bytes": 464304,
+      "rows": 3400,
+      "valid": true
+    },
+    {
+      "path": "province/新疆.json",
+      "bytes": 374075,
+      "rows": 2539,
+      "valid": true
+    },
+    {
+      "path": "province/江苏.json",
+      "bytes": 207065,
+      "rows": 1526,
+      "valid": true
+    },
+    {
+      "path": "province/江西.json",
+      "bytes": 535019,
+      "rows": 3628,
+      "valid": true
+    },
+    {
+      "path": "province/河北.json",
+      "bytes": 493161,
+      "rows": 3753,
+      "valid": true
+    },
+    {
+      "path": "province/河南.json",
+      "bytes": 516536,
+      "rows": 3782,
+      "valid": true
+    },
+    {
+      "path": "province/浙江.json",
+      "bytes": 298835,
+      "rows": 2030,
+      "valid": true
+    },
+    {
+      "path": "province/海南.json",
+      "bytes": 299020,
+      "rows": 2027,
+      "valid": true
+    },
+    {
+      "path": "province/湖北.json",
+      "bytes": 407807,
+      "rows": 2784,
+      "valid": true
+    },
+    {
+      "path": "province/湖南.json",
+      "bytes": 450019,
+      "rows": 3060,
+      "valid": true
+    },
+    {
+      "path": "province/甘肃.json",
+      "bytes": 499074,
+      "rows": 3645,
+      "valid": true
+    },
+    {
+      "path": "province/福建.json",
+      "bytes": 381967,
+      "rows": 2607,
+      "valid": true
+    },
+    {
+      "path": "province/西藏.json",
+      "bytes": 334864,
+      "rows": 2279,
+      "valid": true
+    },
+    {
+      "path": "province/贵州.json",
+      "bytes": 525781,
+      "rows": 3870,
+      "valid": true
+    },
+    {
+      "path": "province/辽宁.json",
+      "bytes": 302660,
+      "rows": 2082,
+      "valid": true
+    },
+    {
+      "path": "province/重庆.json",
+      "bytes": 353598,
+      "rows": 2420,
+      "valid": true
+    },
+    {
+      "path": "province/陕西.json",
+      "bytes": 327800,
+      "rows": 2416,
+      "valid": true
+    },
+    {
+      "path": "province/青海.json",
+      "bytes": 334864,
+      "rows": 2279,
+      "valid": true
+    },
+    {
+      "path": "province/黑龙江.json",
+      "bytes": 522892,
+      "rows": 2501,
+      "valid": true
+    }
+  ]
+}

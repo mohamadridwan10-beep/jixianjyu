@@ -1,0 +1,1253 @@
+{
+  "majors": [
+    {
+      "id": 1,
+      "name": "计算机科学与技术",
+      "category": "工学",
+      "difficulty": "高",
+      "scoreRange": [
+        580,
+        750
+      ],
+      "employment": "优秀",
+      "description": "培养具有良好科学素养,系统掌握计算机科学与技术的基本理论、基本知识和基本技能的高级专门人才",
+      "prospects": "互联网、软件开发、人工智能等领域就业前景广阔",
+      "nameFeatures": [
+        "智",
+        "慧",
+        "科",
+        "技",
+        "创",
+        "新"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "软件工程",
+      "category": "工学",
+      "difficulty": "高",
+      "scoreRange": [
+        570,
+        740
+      ],
+      "employment": "优秀",
+      "description": "培养能够从事软件开发、测试、维护和软件项目管理的高级工程技术人才",
+      "prospects": "软件公司、互联网企业、金融科技等行业需求量大",
+      "nameFeatures": [
+        "程",
+        "序",
+        "码",
+        "软",
+        "件",
+        "开"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "人工智能",
+      "category": "工学",
+      "difficulty": "高",
+      "scoreRange": [
+        590,
+        750
+      ],
+      "employment": "优秀",
+      "description": "培养人工智能领域的科学研究、技术开发及应用的专门人才",
+      "prospects": "AI公司、科技巨头、研究院所等高薪就业",
+      "nameFeatures": [
+        "智",
+        "能",
+        "机",
+        "器",
+        "学",
+        "习"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "数据科学与大数据技术",
+      "category": "工学",
+      "difficulty": "高",
+      "scoreRange": [
+        575,
+        735
+      ],
+      "employment": "优秀",
+      "description": "培养大数据科学与工程领域的复合型高级技术人才",
+      "prospects": "大数据公司、互联网企业、金融机构等数据分析岗位",
+      "nameFeatures": [
+        "数",
+        "据",
+        "分",
+        "析",
+        "统",
+        "计"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "电子信息工程",
+      "category": "工学",
+      "difficulty": "中高",
+      "scoreRange": [
+        560,
+        720
+      ],
+      "employment": "良好",
+      "description": "培养具备电子技术和信息系统的基础知识的高级工程技术人才",
+      "prospects": "通信、电子、互联网等行业技术开发岗位",
+      "nameFeatures": [
+        "电",
+        "子",
+        "信",
+        "息",
+        "通",
+        "讯"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "临床医学",
+      "category": "医学",
+      "difficulty": "高",
+      "scoreRange": [
+        600,
+        750
+      ],
+      "employment": "优秀",
+      "description": "培养具备基础医学、临床医学的基本理论和医疗预防的基本技能的医学专门人才",
+      "prospects": "医院、诊所、医疗机构等医疗岗位,社会地位高",
+      "nameFeatures": [
+        "医",
+        "药",
+        "康",
+        "健",
+        "治",
+        "疗"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "口腔医学",
+      "category": "医学",
+      "difficulty": "高",
+      "scoreRange": [
+        590,
+        740
+      ],
+      "employment": "优秀",
+      "description": "培养具备医学基础理论和临床医学知识,掌握口腔医学的基本理论和临床操作技能的医学专门人才",
+      "prospects": "口腔医院、综合医院口腔科、私人诊所等",
+      "nameFeatures": [
+        "口",
+        "齿",
+        "牙",
+        "医",
+        "美",
+        "容"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "金融学",
+      "category": "经济学",
+      "difficulty": "中高",
+      "scoreRange": [
+        570,
+        730
+      ],
+      "employment": "良好",
+      "description": "培养具有金融学理论知识及专业技能的专门人才",
+      "prospects": "银行、证券、保险、投资等金融机构",
+      "nameFeatures": [
+        "金",
+        "财",
+        "富",
+        "银",
+        "投",
+        "资"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "会计学",
+      "category": "管理学",
+      "difficulty": "中",
+      "scoreRange": [
+        550,
+        700
+      ],
+      "employment": "良好",
+      "description": "培养具备管理、经济、法律和会计学等方面的知识和能力的工商管理学科高级专门人才",
+      "prospects": "企事业单位、会计师事务所、金融机构等财务岗位",
+      "nameFeatures": [
+        "账",
+        "财",
+        "务",
+        "计",
+        "算",
+        "钱"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "法学",
+      "category": "法学",
+      "difficulty": "中高",
+      "scoreRange": [
+        565,
+        720
+      ],
+      "employment": "中等",
+      "description": "培养系统掌握法学知识,熟悉我国法律和党的相关政策的专门人才",
+      "prospects": "律师事务所、法院、检察院、企业法务等",
+      "nameFeatures": [
+        "法",
+        "律",
+        "正",
+        "义",
+        "公",
+        "平"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "建筑学",
+      "category": "工学",
+      "difficulty": "中高",
+      "scoreRange": [
+        575,
+        725
+      ],
+      "employment": "良好",
+      "description": "培养具备建筑设计、城市设计、室内设计等方面的知识和专业技能的人才",
+      "prospects": "建筑设计院、房地产公司、装饰公司等",
+      "nameFeatures": [
+        "建",
+        "筑",
+        "设",
+        "计",
+        "房",
+        "屋"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "土木工程",
+      "category": "工学",
+      "difficulty": "中",
+      "scoreRange": [
+        555,
+        705
+      ],
+      "employment": "良好",
+      "description": "培养掌握土木工程学科的基本理论和基本知识的高级工程技术人才",
+      "prospects": "建筑公司、工程咨询公司、政府建设部门等",
+      "nameFeatures": [
+        "土",
+        "木",
+        "工",
+        "程",
+        "建",
+        "造"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "机械工程",
+      "category": "工学",
+      "difficulty": "中",
+      "scoreRange": [
+        560,
+        710
+      ],
+      "employment": "良好",
+      "description": "培养具备机械设计制造基础知识与应用能力的高级工程技术人才",
+      "prospects": "制造业、汽车行业、机械设备公司等",
+      "nameFeatures": [
+        "机",
+        "械",
+        "制",
+        "造",
+        "工",
+        "业"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "电气工程及其自动化",
+      "category": "工学",
+      "difficulty": "中",
+      "scoreRange": [
+        565,
+        715
+      ],
+      "employment": "良好",
+      "description": "培养能够从事电气工程及其自动化领域相关的工程设计、生产制造、系统运行等工作的复合型工程技术人才",
+      "prospects": "电力公司、自动化公司、制造业等",
+      "nameFeatures": [
+        "电",
+        "气",
+        "自",
+        "动",
+        "控",
+        "制"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "师范教育",
+      "category": "教育学",
+      "difficulty": "中",
+      "scoreRange": [
+        550,
+        690
+      ],
+      "employment": "稳定",
+      "description": "培养具有良好思想道德品质、扎实的学科知识和较强的教育教学能力的教师",
+      "prospects": "中小学、培训机构、教育管理部门等",
+      "nameFeatures": [
+        "师",
+        "教",
+        "育",
+        "学",
+        "知",
+        "识"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "心理学",
+      "category": "理学",
+      "difficulty": "中",
+      "scoreRange": [
+        555,
+        695
+      ],
+      "employment": "中等",
+      "description": "培养具备心理学的基本理论、基本知识、基本技能的专门人才",
+      "prospects": "心理咨询机构、医院、学校、企业HR等",
+      "nameFeatures": [
+        "心",
+        "理",
+        "情",
+        "感",
+        "思",
+        "维"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "新闻传播学",
+      "category": "文学",
+      "difficulty": "中",
+      "scoreRange": [
+        560,
+        700
+      ],
+      "employment": "中等",
+      "description": "培养具备系统的新闻理论知识与技能、宽广的文化与科学知识的新闻传播学专门人才",
+      "prospects": "媒体机构、广告公司、企业宣传部门等",
+      "nameFeatures": [
+        "新",
+        "闻",
+        "传",
+        "播",
+        "媒",
+        "体"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "英语",
+      "category": "文学",
+      "difficulty": "中",
+      "scoreRange": [
+        550,
+        690
+      ],
+      "employment": "中等",
+      "description": "培养具有扎实的英语语言基础和比较广泛的科学文化知识的外语专门人才",
+      "prospects": "翻译公司、外贸企业、教育机构、外企等",
+      "nameFeatures": [
+        "英",
+        "语",
+        "外",
+        "国",
+        "际",
+        "交"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "市场营销",
+      "category": "管理学",
+      "difficulty": "中",
+      "scoreRange": [
+        545,
+        685
+      ],
+      "employment": "良好",
+      "description": "培养具备管理学、经济学和现代市场营销学的基本理论及基本技能的专门人才",
+      "prospects": "各类企业市场部、销售部、广告公司等",
+      "nameFeatures": [
+        "市",
+        "场",
+        "营",
+        "销",
+        "商",
+        "贸"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "国际经济与贸易",
+      "category": "经济学",
+      "difficulty": "中",
+      "scoreRange": [
+        555,
+        695
+      ],
+      "employment": "中等",
+      "description": "培养能较系统地掌握经济学基本原理和国际经济、国际贸易的基本理论的专门人才",
+      "prospects": "外贸公司、跨国企业、政府贸易部门等",
+      "nameFeatures": [
+        "国",
+        "际",
+        "贸",
+        "易",
+        "经",
+        "济"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "动物医学",
+      "category": "畜牧业类",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "中等",
+      "description": "培养具备动物医学基本理论、基本知识和基本技能的高级科学技术人才",
+      "prospects": "动物医院、畜牧场、兽医站、动物检疫部门等",
+      "nameFeatures": ["动", "物", "医", "兽", "宠", "物"]
+    },
+    {
+      "id": 22,
+      "name": "动物防疫与检疫",
+      "category": "畜牧业类",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "中等",
+      "description": "培养动物疫病防控和动物检疫方面的专业技术人才",
+      "prospects": "动物检疫站、海关、畜牧兽医部门、动物疫病预防控制中心等",
+      "nameFeatures": ["防", "疫", "检", "疫", "动", "物"]
+    },
+    {
+      "id": 23,
+      "name": "地质类",
+      "category": "矿山地质",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "中等",
+      "description": "培养地质勘探、矿物资源开发等方面的专业技术人才",
+      "prospects": "地质勘探单位、矿山企业、地质调查院等",
+      "nameFeatures": ["地", "质", "矿", "山", "勘", "探"]
+    },
+    {
+      "id": 24,
+      "name": "测绘地理信息类",
+      "category": "工程测量技术",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "中等",
+      "description": "培养测绘工程、地理信息系统等方面的专业技术人才",
+      "prospects": "测绘院、规划设计院、地理信息公司等",
+      "nameFeatures": ["测", "绘", "地", "理", "信", "息"]
+    },
+    {
+      "id": 25,
+      "name": "安全类",
+      "category": "安全技术与管理",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "中等",
+      "description": "培养安全工程、安全管理等方面的专业技术人才",
+      "prospects": "安全监察部门、企业安全管理部门、安全咨询公司等",
+      "nameFeatures": ["安", "全", "防", "护", "管", "理"]
+    },
+    {
+      "id": 26,
+      "name": "石油与天然气类",
+      "category": "油气储运技术",
+      "difficulty": "低",
+      "scoreRange": [200, 300],
+      "employment": "良好",
+      "description": "培养石油天然气开采、储运等方面的专业技术人才",
+      "prospects": "石油公司、天然气公司、石化企业等",
+      "nameFeatures": ["石", "油", "天", "然", "气", "能"]
+    },
+    {
+      "id": 27,
+      "name": "热能与发电工程类",
+      "category": "城市热能应用技术",
+      "difficulty": "中",
+      "scoreRange": [300, 400],
+      "employment": "中等",
+      "description": "培养热能工程、发电技术等方面的专业技术人才",
+      "prospects": "发电厂、热力公司、能源企业等",
+      "nameFeatures": ["热", "能", "发", "电", "工", "程"]
+    },
+    {
+      "id": 28,
+      "name": "电力技术类",
+      "category": "供用电技术",
+      "difficulty": "中",
+      "scoreRange": [300, 400],
+      "employment": "良好",
+      "description": "培养电力系统运行、维护和管理的专业技术人才",
+      "prospects": "电力公司、供电局、电力设备制造企业等",
+      "nameFeatures": ["电", "力", "供", "电", "技", "术"]
+    },
+    {
+      "id": 29,
+      "name": "非金属材料类",
+      "category": "复合材料工程技术",
+      "difficulty": "中",
+      "scoreRange": [300, 400],
+      "employment": "良好",
+      "description": "培养非金属材料和复合材料工程技术人才",
+      "prospects": "材料制造企业、建材公司、化工企业等",
+      "nameFeatures": ["材", "料", "复", "合", "工", "程"]
+    },
+    {
+      "id": 30,
+      "name": "水利类",
+      "category": "水文与水资源工程",
+      "difficulty": "中",
+      "scoreRange": [300, 400],
+      "employment": "良好",
+      "description": "培养水利工程、水文水资源等方面的专业技术人才",
+      "prospects": "水利部门、水务公司、环保部门等",
+      "nameFeatures": ["水", "利", "水", "文", "资", "源"]
+    },
+    {
+      "id": 31,
+      "name": "水利水电设备类",
+      "category": "水电站动力设备",
+      "difficulty": "中",
+      "scoreRange": [300, 400],
+      "employment": "良好",
+      "description": "培养水电站设备运行维护的专业技术人才",
+      "prospects": "水电站、电力公司、水利工程公司等",
+      "nameFeatures": ["水", "电", "设", "备", "动", "力"]
+    },
+    {
+      "id": 32,
+      "name": "铁道装备类",
+      "category": "铁道机车车辆制造与维护",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养铁道机车车辆制造维护的专业技术人才",
+      "prospects": "铁路局、机车车辆制造企业、地铁公司等",
+      "nameFeatures": ["铁", "道", "机", "车", "制", "造"]
+    },
+    {
+      "id": 33,
+      "name": "机械设计制造类",
+      "category": "机械制造与自动化",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养机械制造和自动化技术的专业人才",
+      "prospects": "制造业、自动化设备公司、机械加工企业等",
+      "nameFeatures": ["机", "械", "制", "造", "自", "动"]
+    },
+    {
+      "id": 34,
+      "name": "机械设计制造类",
+      "category": "数控技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养数控设备操作和维护的专业技术人才",
+      "prospects": "机械加工企业、数控设备制造商、模具公司等",
+      "nameFeatures": ["数", "控", "技", "术", "机", "械"]
+    },
+    {
+      "id": 35,
+      "name": "机械设计制造类",
+      "category": "铸造技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养金属铸造工艺和技术的专业人才",
+      "prospects": "铸造企业、金属加工公司、汽车制造业等",
+      "nameFeatures": ["铸", "造", "技", "术", "金", "属"]
+    },
+    {
+      "id": 36,
+      "name": "机械设计制造类",
+      "category": "特种加工技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养特种加工工艺和设备操作的专业人才",
+      "prospects": "精密加工企业、航空航天、电子制造业等",
+      "nameFeatures": ["特", "种", "加", "工", "精", "密"]
+    },
+    {
+      "id": 37,
+      "name": "机械设计制造类",
+      "category": "电机与电器技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养电机电器设计制造的专业技术人才",
+      "prospects": "电机制造企业、电器公司、自动化设备厂等",
+      "nameFeatures": ["电", "机", "电", "器", "技", "术"]
+    },
+    {
+      "id": 38,
+      "name": "自动化类",
+      "category": "机电一体化技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养机电一体化系统设计维护的专业人才",
+      "prospects": "自动化设备公司、制造业、机电设备厂等",
+      "nameFeatures": ["机", "电", "一", "体", "自", "动"]
+    },
+    {
+      "id": 39,
+      "name": "自动化类",
+      "category": "工业过程自动化技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养工业自动化控制系统的专业技术人才",
+      "prospects": "化工企业、制造业、自动化工程公司等",
+      "nameFeatures": ["工", "业", "自", "动", "控", "制"]
+    },
+    {
+      "id": 40,
+      "name": "自动化类",
+      "category": "工业网络技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养工业网络通信和控制的专业技术人才",
+      "prospects": "自动化公司、工业互联网企业、制造业等",
+      "nameFeatures": ["工", "业", "网", "络", "通", "信"]
+    },
+    {
+      "id": 41,
+      "name": "自动化类",
+      "category": "电梯工程技术",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养电梯安装维护和管理的专业技术人才",
+      "prospects": "电梯公司、物业管理、建筑工程公司等",
+      "nameFeatures": ["电", "梯", "工", "程", "维", "护"]
+    },
+    {
+      "id": 42,
+      "name": "铁道装备类",
+      "category": "铁道机车车辆制造与维护",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养铁道机车车辆制造维护的专业技术人才",
+      "prospects": "铁路局、机车车辆制造企业、地铁公司等",
+      "nameFeatures": ["铁", "道", "机", "车", "制", "造"]
+    },
+    {
+      "id": 43,
+      "name": "铁道装备类",
+      "category": "铁道通信信号设备制造与维护",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养铁道通信信号设备的专业技术人才",
+      "prospects": "铁路局、信号设备制造商、地铁公司等",
+      "nameFeatures": ["铁", "道", "通", "信", "信", "号"]
+    },
+    {
+      "id": 44,
+      "name": "铁道装备类",
+      "category": "铁道施工和养路机械制造与维护",
+      "difficulty": "中",
+      "scoreRange": [350, 450],
+      "employment": "良好",
+      "description": "培养铁道施工养路机械的专业技术人才",
+      "prospects": "铁路工程公司、机械制造企业、铁路局等",
+      "nameFeatures": ["铁", "道", "施", "工", "机", "械"]
+    },
+    {
+      "id": 45,
+      "name": "经济学类",
+      "category": "经济学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养具有扎实经济学理论基础的专业人才",
+      "prospects": "银行、证券、政府部门、研究机构等",
+      "nameFeatures": ["经", "济", "学", "理", "论", "分"]
+    },
+    {
+      "id": 46,
+      "name": "财政学类",
+      "category": "税收学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养税收理论与实务的专业人才",
+      "prospects": "税务部门、财政部门、会计师事务所等",
+      "nameFeatures": ["财", "政", "税", "收", "学", "务"]
+    },
+    {
+      "id": 47,
+      "name": "金融学类",
+      "category": "金融工程",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养金融产品设计和风险管理的专业人才",
+      "prospects": "银行、证券公司、保险公司、基金公司等",
+      "nameFeatures": ["金", "融", "工", "程", "投", "资"]
+    },
+    {
+      "id": 48,
+      "name": "经济与贸易类",
+      "category": "国际经济与贸易",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养国际贸易和经济合作的专业人才",
+      "prospects": "外贸公司、跨国企业、政府贸易部门等",
+      "nameFeatures": ["国", "际", "贸", "易", "经", "济"]
+    },
+    {
+      "id": 49,
+      "name": "法学类",
+      "category": "社区矫正",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养社区矫正和司法社会工作的专业人才",
+      "prospects": "司法部门、社区矫正机构、社会工作机构等",
+      "nameFeatures": ["法", "学", "社", "区", "矫", "正"]
+    },
+    {
+      "id": 50,
+      "name": "法学类",
+      "category": "知识产权",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养知识产权保护和管理的专业人才",
+      "prospects": "知识产权事务所、企业法务部、专利局等",
+      "nameFeatures": ["知", "识", "产", "权", "专", "利"]
+    },
+    {
+      "id": 51,
+      "name": "法学类",
+      "category": "监狱学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养监狱管理和罪犯改造的专业人才",
+      "prospects": "监狱系统、司法部门、社会矫正机构等",
+      "nameFeatures": ["监", "狱", "学", "管", "理", "改"]
+    },
+    {
+      "id": 52,
+      "name": "法学类",
+      "category": "法学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "良好",
+      "description": "培养法律理论和实务的专业人才",
+      "prospects": "律师事务所、法院、检察院、企业法务等",
+      "nameFeatures": ["法", "学", "律", "师", "司", "法"]
+    },
+    {
+      "id": 53,
+      "name": "新闻传播类",
+      "category": "新闻学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养新闻采编和传播的专业人才",
+      "prospects": "媒体机构、新闻出版社、网络媒体等",
+      "nameFeatures": ["新", "闻", "传", "播", "媒", "体"]
+    },
+    {
+      "id": 54,
+      "name": "中国语言文学类",
+      "category": "汉语言文学",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养汉语言文学研究和教学的专业人才",
+      "prospects": "教育机构、出版社、文化机构、媒体等",
+      "nameFeatures": ["汉", "语", "文", "学", "语", "言"]
+    },
+    {
+      "id": 55,
+      "name": "中国语言文学类",
+      "category": "汉语国际教育",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养对外汉语教学的专业人才",
+      "prospects": "国际学校、孔子学院、对外汉语培训机构等",
+      "nameFeatures": ["汉", "语", "国", "际", "教", "育"]
+    },
+    {
+      "id": 56,
+      "name": "机械类",
+      "category": "机械工程",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养机械工程设计制造的专业人才",
+      "prospects": "制造业、机械设计院、汽车行业等",
+      "nameFeatures": ["机", "械", "工", "程", "设", "计"]
+    },
+    {
+      "id": 57,
+      "name": "机械类",
+      "category": "机械设计制造及其自动化",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养机械设计制造和自动化的专业人才",
+      "prospects": "制造业、自动化设备公司、机械设计院等",
+      "nameFeatures": ["机", "械", "设", "计", "自", "动"]
+    },
+    {
+      "id": 58,
+      "name": "机械类",
+      "category": "材料成型及控制工程",
+      "difficulty": "中",
+      "scoreRange": [450, 550],
+      "employment": "优秀",
+      "description": "培养材料成型工艺和控制的专业人才",
+      "prospects": "材料加工企业、汽车制造、航空航天等",
+      "nameFeatures": ["材", "料", "成", "型", "控", "制"]
+    },
+    {
+      "id": 59,
+      "name": "仪器类",
+      "category": "测控技术与仪器",
+      "difficulty": "中",
+      "scoreRange": [550, 620],
+      "employment": "优秀",
+      "description": "培养测量控制和仪器仪表的专业人才",
+      "prospects": "仪器仪表公司、自动化企业、科研院所等",
+      "nameFeatures": ["测", "控", "仪", "器", "技", "术"]
+    },
+    {
+      "id": 60,
+      "name": "仪器类",
+      "category": "智能感知工程",
+      "difficulty": "中",
+      "scoreRange": [550, 620],
+      "employment": "优秀",
+      "description": "培养智能感知和信息处理的专业人才",
+      "prospects": "智能设备公司、物联网企业、科技公司等",
+      "nameFeatures": ["智", "能", "感", "知", "工", "程"]
+    },
+    {
+      "id": 61,
+      "name": "仪器类",
+      "category": "精密仪器",
+      "difficulty": "中",
+      "scoreRange": [550, 620],
+      "employment": "优秀",
+      "description": "培养精密仪器设计制造的专业人才",
+      "prospects": "精密仪器公司、科研院所、高端制造业等",
+      "nameFeatures": ["精", "密", "仪", "器", "制", "造"]
+    },
+    {
+      "id": 62,
+      "name": "材料类",
+      "category": "材料科学与工程",
+      "difficulty": "中",
+      "scoreRange": [470, 550],
+      "employment": "优秀",
+      "description": "培养材料科学研究和工程应用的专业人才",
+      "prospects": "材料研发企业、新材料公司、科研院所等",
+      "nameFeatures": ["材", "料", "科", "学", "工", "程"]
+    },
+    {
+      "id": 63,
+      "name": "材料类",
+      "category": "复合材料与工程",
+      "difficulty": "中",
+      "scoreRange": [470, 550],
+      "employment": "优秀",
+      "description": "培养复合材料设计制造的专业人才",
+      "prospects": "航空航天、汽车制造、新材料企业等",
+      "nameFeatures": ["复", "合", "材", "料", "工", "程"]
+    },
+    {
+      "id": 64,
+      "name": "材料类",
+      "category": "功能材料",
+      "difficulty": "中",
+      "scoreRange": [470, 550],
+      "employment": "优秀",
+      "description": "培养功能材料研发应用的专业人才",
+      "prospects": "新材料企业、电子材料公司、科研院所等",
+      "nameFeatures": ["功", "能", "材", "料", "研", "发"]
+    },
+    {
+      "id": 65,
+      "name": "能源动力类",
+      "category": "能源与动力工程",
+      "difficulty": "中",
+      "scoreRange": [470, 550],
+      "employment": "优秀",
+      "description": "培养能源动力系统的专业人才",
+      "prospects": "电力公司、能源企业、动力设备制造等",
+      "nameFeatures": ["能", "源", "动", "力", "工", "程"]
+    },
+    {
+      "id": 66,
+      "name": "能源动力类",
+      "category": "新能源科学与工程",
+      "difficulty": "中",
+      "scoreRange": [470, 550],
+      "employment": "优秀",
+      "description": "培养新能源技术开发的专业人才",
+      "prospects": "新能源企业、太阳能公司、风电企业等",
+      "nameFeatures": ["新", "能", "源", "科", "学", "工"]
+    },
+    {
+      "id": 67,
+      "name": "电气类",
+      "category": "电气工程及其自动化",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养电气工程和自动化的专业人才",
+      "prospects": "电力公司、自动化企业、电气设备制造等",
+      "nameFeatures": ["电", "气", "工", "程", "自", "动"]
+    },
+    {
+      "id": 68,
+      "name": "电气类",
+      "category": "智能电网信息工程",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养智能电网技术的专业人才",
+      "prospects": "电力公司、智能电网企业、电力设备制造等",
+      "nameFeatures": ["智", "能", "电", "网", "信", "息"]
+    },
+    {
+      "id": 69,
+      "name": "电气类",
+      "category": "电缆工程",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养电缆工程技术的专业人才",
+      "prospects": "电缆制造企业、电力工程公司、通信企业等",
+      "nameFeatures": ["电", "缆", "工", "程", "制", "造"]
+    },
+    {
+      "id": 70,
+      "name": "电气类",
+      "category": "光源与照明",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养照明工程和光源技术的专业人才",
+      "prospects": "照明企业、LED公司、建筑设计院等",
+      "nameFeatures": ["光", "源", "照", "明", "工", "程"]
+    },
+    {
+      "id": 71,
+      "name": "电子信息类",
+      "category": "电子信息工程",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养电子信息系统设计开发的专业人才",
+      "prospects": "电子企业、通信公司、科技公司等",
+      "nameFeatures": ["电", "子", "信", "息", "工", "程"]
+    },
+    {
+      "id": 72,
+      "name": "电子信息类",
+      "category": "通信工程",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养通信系统和网络技术的专业人才",
+      "prospects": "通信运营商、通信设备制造商、网络公司等",
+      "nameFeatures": ["通", "信", "工", "程", "网", "络"]
+    },
+    {
+      "id": 73,
+      "name": "电子信息类",
+      "category": "电子科学与技术",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养电子科学技术研发的专业人才",
+      "prospects": "电子企业、半导体公司、科研院所等",
+      "nameFeatures": ["电", "子", "科", "学", "技", "术"]
+    },
+    {
+      "id": 74,
+      "name": "电子信息类",
+      "category": "光电信息科学与工程",
+      "difficulty": "中",
+      "scoreRange": [510, 600],
+      "employment": "优秀",
+      "description": "培养光电信息技术的专业人才",
+      "prospects": "光电企业、激光公司、光通信企业等",
+      "nameFeatures": ["光", "电", "信", "息", "科", "学"]
+    },
+    {
+      "id": 75,
+      "name": "自动化",
+      "category": "自动化",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养自动化控制系统的专业人才",
+      "prospects": "自动化企业、制造业、控制系统公司等",
+      "nameFeatures": ["自", "动", "化", "控", "制", "系"]
+    },
+    {
+      "id": 76,
+      "name": "自动化类",
+      "category": "轨道交通信号与控制",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养轨道交通信号控制的专业人才",
+      "prospects": "地铁公司、铁路局、轨道交通设备制造等",
+      "nameFeatures": ["轨", "道", "交", "通", "信", "号"]
+    },
+    {
+      "id": 77,
+      "name": "自动化类",
+      "category": "工业智能",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养工业智能化技术的专业人才",
+      "prospects": "智能制造企业、工业互联网公司、自动化企业等",
+      "nameFeatures": ["工", "业", "智", "能", "制", "造"]
+    },
+    {
+      "id": 78,
+      "name": "计算机类",
+      "category": "软件工程",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养软件开发和工程管理的专业人才",
+      "prospects": "软件公司、互联网企业、IT服务公司等",
+      "nameFeatures": ["软", "件", "工", "程", "开", "发"]
+    },
+    {
+      "id": 79,
+      "name": "测绘类",
+      "category": "遥感科学与技术",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养遥感技术应用的专业人才",
+      "prospects": "测绘院、遥感公司、地理信息企业等",
+      "nameFeatures": ["遥", "感", "科", "学", "技", "术"]
+    },
+    {
+      "id": 80,
+      "name": "兵器类",
+      "category": "武器系统与工程",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养武器系统设计的专业人才",
+      "prospects": "军工企业、国防科研院所、兵器制造企业等",
+      "nameFeatures": ["兵", "器", "武", "器", "系", "统"]
+    },
+    {
+      "id": 81,
+      "name": "航空航天类",
+      "category": "航空航天工程",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养航空航天工程技术的专业人才",
+      "prospects": "航空航天企业、科研院所、飞机制造企业等",
+      "nameFeatures": ["航", "空", "航", "天", "工", "程"]
+    },
+    {
+      "id": 82,
+      "name": "核工程类",
+      "category": "核工程与核技术",
+      "difficulty": "中",
+      "scoreRange": [530, 650],
+      "employment": "稳定",
+      "description": "培养核工程技术的专业人才",
+      "prospects": "核电站、核技术企业、科研院所等",
+      "nameFeatures": ["核", "工", "程", "核", "技", "术"]
+    },
+    {
+      "id": 83,
+      "name": "临床医学类",
+      "category": "临床医学",
+      "difficulty": "高",
+      "scoreRange": [570, 660],
+      "employment": "稳定",
+      "description": "培养临床医疗诊治的专业人才",
+      "prospects": "医院、诊所、医疗机构等",
+      "nameFeatures": ["临", "床", "医", "学", "诊", "治"]
+    },
+    {
+      "id": 84,
+      "name": "临床医学类",
+      "category": "麻醉学",
+      "difficulty": "高",
+      "scoreRange": [570, 660],
+      "employment": "稳定",
+      "description": "培养麻醉医学的专业人才",
+      "prospects": "医院麻醉科、手术室、重症监护等",
+      "nameFeatures": ["麻", "醉", "学", "医", "学", "手"]
+    },
+    {
+      "id": 85,
+      "name": "临床医学类",
+      "category": "医学影像学",
+      "difficulty": "高",
+      "scoreRange": [570, 660],
+      "employment": "稳定",
+      "description": "培养医学影像诊断的专业人才",
+      "prospects": "医院影像科、体检中心、医疗设备企业等",
+      "nameFeatures": ["医", "学", "影", "像", "诊", "断"]
+    },
+    {
+      "id": 86,
+      "name": "临床医学类",
+      "category": "眼视光医学",
+      "difficulty": "高",
+      "scoreRange": [570, 660],
+      "employment": "稳定",
+      "description": "培养眼科和视光学的专业人才",
+      "prospects": "眼科医院、视光中心、眼镜企业等",
+      "nameFeatures": ["眼", "视", "光", "医", "学", "眼"]
+    },
+    {
+      "id": 87,
+      "name": "临床医学类",
+      "category": "精神医学",
+      "difficulty": "高",
+      "scoreRange": [570, 660],
+      "employment": "稳定",
+      "description": "培养精神心理疾病诊治的专业人才",
+      "prospects": "精神病院、心理咨询机构、综合医院精神科等",
+      "nameFeatures": ["精", "神", "医", "学", "心", "理"]
+    }
+  ],
+  "categories": [
+    {
+      "name": "工学",
+      "description": "以工程技术为主要学习内容的学科",
+      "color": "#2196F3"
+    },
+    {
+      "name": "医学",
+      "description": "研究人体健康与疾病的学科",
+      "color": "#4CAF50"
+    },
+    {
+      "name": "经济学",
+      "description": "研究经济活动规律的学科",
+      "color": "#FF9800"
+    },
+    {
+      "name": "管理学",
+      "description": "研究管理活动规律的学科",
+      "color": "#9C27B0"
+    },
+    {
+      "name": "法学",
+      "description": "研究法律现象的学科",
+      "color": "#795548"
+    },
+    {
+      "name": "教育学",
+      "description": "研究教育现象和教育问题的学科",
+      "color": "#607D8B"
+    },
+    {
+      "name": "理学",
+      "description": "研究自然现象及其规律的学科",
+      "color": "#3F51B5"
+    },
+    {
+      "name": "文学",
+      "description": "以语言文字为工具形象化地反映现实的艺术",
+      "color": "#E91E63"
+    }
+  ],
+  "scoreRanges": [
+    {
+      "range": "700-750",
+      "level": "顶尖",
+      "description": "顶尖院校王牌专业",
+      "majors": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "range": "650-699",
+      "level": "优秀",
+      "description": "985/211院校热门专业",
+      "majors": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "range": "600-649",
+      "level": "良好",
+      "description": "重点大学一般专业",
+      "majors": [
+        9,
+        10,
+        12,
+        13,
+        14,
+        17
+      ]
+    },
+    {
+      "range": "550-599",
+      "level": "中等",
+      "description": "普通本科院校专业",
+      "majors": [
+        15,
+        16,
+        18,
+        19,
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>泉州集贤教育志愿推荐系统2026</title>
+    <link rel="icon" href="/jixian-logo.png?v=2026" />
+    <style>
+      img[src^="/jixian-logo.png"] {
+        object-fit: contain;
+      }
+    </style>
+    <script>
+      (() => {
+        const oldTitle = "2025高考志愿填报\n直播专场";
+        const newTitle = "泉州集贤教育志愿推荐系统2026";
+        const currentTitle = localStorage.getItem("liveTitle");
+        if (!currentTitle || currentTitle === oldTitle || currentTitle === "2025高考志愿填报 直播专场") {
+          localStorage.setItem("liveTitle", newTitle);
+        }
+        const queryKey = "dashboard.queryState";
+        const queryState = JSON.parse(localStorage.getItem(queryKey) || "{}");
+        if (!queryState.studentProvince || queryState.studentProvince === "福建") {
+          localStorage.setItem(queryKey, JSON.stringify({ ...queryState, studentProvince: "35" }));
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-jixian-2026.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-eXzrLqae.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+

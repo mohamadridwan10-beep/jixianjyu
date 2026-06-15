@@ -1,0 +1,16 @@
+{
+  "name": "jixian-volunteer-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local mirror for Quanzhou Jixian Education volunteer recommendation system 2026.",
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File start-local.ps1",
+    "start:offline": "powershell -ExecutionPolicy Bypass -Command \"$env:JIXIAN_OFFLINE='1'; & '.\\start-local.ps1'\"",
+    "start:tablet": "powershell -ExecutionPolicy Bypass -File start-tablet.ps1",
+    "start:tablet:offline": "powershell -ExecutionPolicy Bypass -Command \"$env:JIXIAN_OFFLINE='1'; & '.\\start-tablet.ps1'\"",
+    "sync:data": "node scripts/sync-upstream-data.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

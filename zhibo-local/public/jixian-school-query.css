@@ -1,0 +1,169 @@
+.jixian-school-button {
+  position: fixed;
+  right: 12px;
+  bottom: 54px;
+  z-index: 70;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  border-radius: 999px;
+  padding: 9px 14px;
+  background: rgba(14, 116, 144, 0.94);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.jixian-school-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: 12px;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.jixian-school-panel {
+  width: min(1100px, 100%);
+  height: min(760px, 100%);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #0f172a;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+}
+
+.jixian-school-header,
+.jixian-school-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.jixian-school-header {
+  justify-content: space-between;
+  background: #0f172a;
+  color: #fff;
+}
+
+.jixian-school-title {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.jixian-school-close,
+.jixian-school-query {
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.jixian-school-close {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.jixian-school-query {
+  background: #2563eb;
+  color: #fff;
+}
+
+.jixian-school-toolbar input,
+.jixian-school-toolbar select {
+  min-width: 0;
+  height: 38px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0 10px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.jixian-school-toolbar input {
+  flex: 1 1 280px;
+}
+
+.jixian-school-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 12px;
+  color: #475569;
+}
+
+.jixian-school-chip {
+  border-radius: 999px;
+  padding: 5px 9px;
+  background: #e0f2fe;
+  color: #075985;
+  font-weight: 700;
+}
+
+.jixian-school-body {
+  flex: 1;
+  overflow: auto;
+}
+
+.jixian-school-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.jixian-school-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #e2e8f0;
+  color: #334155;
+  text-align: left;
+}
+
+.jixian-school-table th,
+.jixian-school-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 9px 10px;
+  white-space: nowrap;
+}
+
+.jixian-school-table td:nth-child(2) {
+  font-weight: 800;
+}
+
+.jixian-school-empty {
+  padding: 48px 16px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .jixian-school-mask {
+    padding: 6px;
+  }
+
+  .jixian-school-panel {
+    height: 100%;
+  }
+
+  .jixian-school-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .jixian-school-toolbar input,
+  .jixian-school-toolbar select,
+  .jixian-school-query {
+    flex: 1 1 100%;
+  }
+}

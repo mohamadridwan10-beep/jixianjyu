@@ -1,0 +1,281 @@
+.jixian-board-button {
+  position: fixed;
+  right: 12px;
+  bottom: 102px;
+  z-index: 70;
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  border-radius: 999px;
+  padding: 9px 14px;
+  background: rgba(37, 99, 235, 0.96);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+}
+
+.jixian-board-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 82;
+  padding: 12px;
+  overflow: auto;
+  background: rgba(248, 250, 252, 0.94);
+  color: #1e293b;
+}
+
+.jixian-board-panel {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.jixian-board-heading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+}
+
+.jixian-board-heading h2 {
+  margin: 0;
+  color: #d84f30;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.jixian-board-heading h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: #d84f30;
+}
+
+.jixian-board-actions {
+  position: absolute;
+  right: 0;
+  display: flex;
+  gap: 8px;
+}
+
+.jixian-board-actions button {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #fff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.jixian-board-grid {
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.12);
+}
+
+.jixian-board-head,
+.jixian-board-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.jixian-board-head {
+  min-height: 106px;
+  background: #3f75cc;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.jixian-board-head > div,
+.jixian-tier-cell,
+.jixian-school-cell {
+  display: flex;
+  align-items: center;
+  border-right: 2px solid rgba(255, 255, 255, 0.55);
+}
+
+.jixian-board-head > div {
+  justify-content: center;
+}
+
+.jixian-board-head > div:last-child,
+.jixian-board-row > div:last-child {
+  border-right: 0;
+}
+
+.jixian-board-row {
+  min-height: 210px;
+  border-top: 2px solid #fff;
+}
+
+.jixian-board-row.is-chong {
+  background: #fff0eb;
+  color: #d84f30;
+}
+
+.jixian-board-row.is-wen {
+  background: #edf3ff;
+  color: #3570c9;
+}
+
+.jixian-board-row.is-bao {
+  background: #ecffed;
+  color: #2e7134;
+}
+
+.jixian-tier-cell {
+  flex-direction: column;
+  justify-content: center;
+  border-right-color: #fff;
+}
+
+.jixian-tier-name {
+  font-size: 42px;
+  font-weight: 950;
+}
+
+.jixian-tier-count {
+  margin-top: 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.jixian-school-cell {
+  align-items: stretch;
+  padding: 20px;
+  border-right-color: #fff;
+}
+
+.jixian-school-list {
+  width: 100%;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.jixian-school-card {
+  border-radius: 8px;
+  padding: 2px 0;
+}
+
+.jixian-school-card summary {
+  list-style: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.jixian-school-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.jixian-school-name {
+  display: block;
+  font-size: clamp(22px, 2.4vw, 32px);
+  font-weight: 950;
+  line-height: 1.35;
+}
+
+.jixian-school-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.jixian-detail-table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.76);
+  color: #1e293b;
+  font-size: 12px;
+}
+
+.jixian-detail-table th,
+.jixian-detail-table td {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.jixian-detail-table th {
+  color: #475569;
+  font-weight: 900;
+}
+
+.jixian-empty-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 120px;
+  color: #94a3b8;
+  font-weight: 800;
+}
+
+.jixian-board-note {
+  margin: 10px 0 0;
+  color: #64748b;
+  font-size: 12px;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .jixian-board-mask {
+    padding: 6px;
+  }
+
+  .jixian-board-heading {
+    justify-content: flex-start;
+    min-height: 62px;
+  }
+
+  .jixian-board-heading h2 {
+    font-size: 22px;
+  }
+
+  .jixian-board-actions {
+    right: 0;
+  }
+
+  .jixian-board-head,
+  .jixian-board-row {
+    grid-template-columns: 70px minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .jixian-board-head {
+    min-height: 68px;
+    font-size: 18px;
+  }
+
+  .jixian-board-row {
+    min-height: 168px;
+  }
+
+  .jixian-tier-name {
+    font-size: 28px;
+  }
+
+  .jixian-tier-count {
+    font-size: 13px;
+  }
+
+  .jixian-school-cell {
+    padding: 12px 10px;
+  }
+
+  .jixian-school-name {
+    font-size: 18px;
+  }
+}

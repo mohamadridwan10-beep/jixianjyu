@@ -1,0 +1,12 @@
+{
+  "name": "jixian-volunteer-local-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File zhibo-local/start-local.ps1",
+    "start:offline": "powershell -ExecutionPolicy Bypass -Command \"$env:JIXIAN_OFFLINE='1'; & 'zhibo-local/start-local.ps1'\"",
+    "start:tablet": "powershell -ExecutionPolicy Bypass -File zhibo-local/start-tablet.ps1",
+    "start:tablet:offline": "powershell -ExecutionPolicy Bypass -Command \"$env:JIXIAN_OFFLINE='1'; & 'zhibo-local/start-tablet.ps1'\"",
+    "sync:data": "npm --prefix zhibo-local run sync:data"
+  }
+}
